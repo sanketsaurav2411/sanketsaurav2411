@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Sanket Saurav — Applied AI, HPC and Systems Engineering">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090D" />
+      <stop offset="60%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0A1519" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="1198" height="278" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="278" rx="14" fill="url(#dotGrid)" />
+
+  <!-- Top Accent Hairline -->
+  <rect x="44" y="34" width="76" height="3" rx="1.5" fill="url(#accentLine)" />
+
+  <!-- Left Content -->
+  <text x="44" y="64" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2">
+    APPLIED AI · HIGH-PERFORMANCE COMPUTING · SYSTEMS ENGINEERING
+  </text>
+
+  <text x="44" y="118" fill="#F1F5F9" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">
+    Sanket Saurav
+  </text>
+
+  <text x="44" y="156" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    Building intelligent systems that turn complex data and real-world problems into practical solutions.
+  </text>
+
+  <!-- Credential Pills -->
+  <rect x="44" y="190" width="240" height="32" rx="6" fill="#131922" stroke="#1E293B" />
+  <circle cx="62" cy="206" r="4" fill="#14B8A6" />
+  <text x="76" y="210" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    Senior Consultant @ o9 Solutions
+  </text>
+
+  <rect x="296" y="190" width="248" height="32" rx="6" fill="#131922" stroke="#1E293B" />
+  <circle cx="314" cy="206" r="4" fill="#22D3EE" />
+  <text x="328" y="210" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    IIT Bombay ePGD (AI &amp; Data Science)
+  </text>
+
+  <rect x="556" y="190" width="152" height="32" rx="6" fill="#131922" stroke="#1E293B" />
+  <text x="574" y="210" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    Bengaluru, India
+  </text>
+
+  <!-- Right Minimal Systems Graph -->
+  <g transform="translate(835, 36)">
+    <rect x="0" y="0" width="320" height="208" rx="10" fill="#07090D" fill-opacity="0.85" stroke="#1E293B" />
+    <text x="16" y="24" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">
+      SYSTEMS ARCHITECTURE GRAPH
+    </text>
+
+    <!-- Edges -->
+    <path d="M 52 78 C 95 78, 95 58, 138 58" fill="none" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.6" />
+    <path d="M 52 78 C 95 78, 95 142, 138 142" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.6" />
+    <path d="M 182 58 C 218 58, 218 100, 254 100" fill="none" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.6" />
+    <path d="M 182 142 C 218 142, 218 100, 254 100" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.6" />
+    <path d="M 160 142 L 160 58" fill="none" stroke="#475569" stroke-dasharray="3 3" stroke-width="1.2" />
+
+    <!-- Pulse Rings (GitHub-safe SMIL) -->
+    <circle cx="254" cy="100" r="14" fill="none" stroke="#14B8A6" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="12;20;12" dur="3.4s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.5;0.08;0.5" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Nodes -->
+    <g>
+      <rect x="20" y="64" width="64" height="28" rx="6" fill="#131922" stroke="#334155" />
+      <text x="52" y="82" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, Menlo, monospace" font-size="10">DATA</text>
+    </g>
+    <g>
+      <rect x="128" y="44" width="66" height="28" rx="6" fill="#131922" stroke="#14B8A6" />
+      <text x="161" y="62" text-anchor="middle" fill="#2DD4BF" font-family="ui-monospace, Menlo, monospace" font-size="10">HPC / ML</text>
+    </g>
+    <g>
+      <rect x="128" y="128" width="66" height="28" rx="6" fill="#131922" stroke="#22D3EE" />
+      <text x="161" y="146" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, Menlo, monospace" font-size="10">RAG</text>
+    </g>
+    <g>
+      <rect x="228" y="86" width="70" height="28" rx="6" fill="#0F2928" stroke="#14B8A6" stroke-width="1.4" />
+      <text x="263" y="104" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600">DECISION</text>
+    </g>
+
+    <!-- Bottom Caption -->
+    <text x="16" y="190" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="10">
+      66.9M flows · 241.2x I/O · 4-repo RAG · 9-mod Quant
+    </text>
+  </g>
+</svg>
